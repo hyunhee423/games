@@ -301,7 +301,7 @@ add('royal', '프린세스', { s: { 사교평가: 450, 예술평가: 400 }, a: [
   pri: '직업·결혼 일체형이라 다른 직업을 함께 가질 수 없음. 청혼을 거절하면 차순위 엔딩',
   card: ['프린세스 메이커', '모든 교육비 0', '운명'], save: '18세 3월 청혼 전 (2월 일정 편성 전). 수락·거절로 엔딩 2개 회수',
   u: ['책 구매 시점: 나무위키는 12세까지(13세 이후도 가능), 영문 공략은 10세 전이라고 적음', '평가치: 영문 공략은 사교 500·예술 500'] });
-add('royal', '여왕', { s: { 사교평가: 500 }, a: [[P, 500], [M, 500], [C, 800], [S, 500]], anyS: [['전사평가', 400], ['마법평가', 400]], al: 'hi',
+add('royal', '여왕', { est: ['성향'], s: { 사교평가: 500 }, a: [[P, 500], [M, 500], [C, 800], [S, 500]], anyS: [['전사평가', 400], ['마법평가', 400]], al: 'hi',
   ev: ['마지막 수확제까지 사교평가 500 확보', '추밀원 이벤트 (반란 진압 없이도 가능)', '자유행동의 필수 이벤트'],
   pri: '마왕과 성향이 정반대. 외교관보다 요구치가 높은 상위 루트',
   card: ['완벽한 군림', '활동 성공률 100%에서 시작 (디버프로는 내려갈 수 있음)', '운명'], save: "성향 +225 도달 전 저장해 두면 외교관 쪽으로 돌릴 수 있음",
@@ -324,7 +324,7 @@ add('war', '수도정예병단', { s: { 전사평가: 250 }, a: [[P, 500]], al: 
   u: ["자유행동 '슬러슬러 퇴치' 이벤트 필요 여부가 자료 안에서 엇갈림"] });
 add('war', '모험가', { s: { 체력: 400, 힘: 400, 전사평가: 250 }, ev: ['탐험지 3곳(태초의 산·마비안·아즈란) 모두 완주'],
   pri: '검술 도장 사범보다 우선. 성향은 중립~혼돈 권장 (질서면 상위 엔딩으로 감)', card: ['위기 탈출 능력', '몬스터에게서 항상 도주 성공', '운명'], save: '세 번째 탐험지 완주 직전' });
-add('war', '마법검사', { s: { 전사평가: 250, 마법평가: 250, 힘: 600, 마력: 600, 민첩: 390 }, any: [['검술', 'C'], ['체술', 'C']], g: [['마법학', 'B']],
+add('war', '마법검사', { est: ['검술', '체술', '마법학'], s: { 전사평가: 250, 마법평가: 250, 힘: 600, 마력: 600, 민첩: 390 }, any: [['검술', 'C'], ['체술', 'C']], g: [['마법학', 'B']],
   ev: ['물리 무기를 착용하고 수확제 패배 → 마법 선생 이벤트 → 검·마법 융합 컷신', '토벌 이벤트는 거절'],
   pri: '전사·마법 S급 알바를 하면 그 직업 쪽으로 끌려갈 수 있음', card: ['검과 마법의 균형', '매월 가장 낮은 능력치 +6', '운명'], save: '수확제 직전',
   u: ['필요한 교육 등급(C/B/A)은 자료에서도 확인 필요로 표시', '수확제 우승 루트로도 떴다는 기록'] });
@@ -334,7 +334,7 @@ add('war', '체술 사범', { s: { 체력: 300, 정신력: 300 }, g: [['체술',
 add('war', '검의 무희', { s: { 매력: 500 }, g: [['검술', 'A'], ['무용', 'A']], ev: ['검술 이벤트 1 → 무용 이벤트 2'], card: ['검에서 나오는 자신감', '장착한 검이 강할수록 활동 성공률 증가', '신념'], save: '두 번째(무용) 이벤트 직전' });
 
 /* ---- 마법 ---- */
-add('magic', '왕궁마법사', { s: { 마법평가: 450, 사교평가: 250, 지능: 900, 마력: 900, 정신력: 500, 기품: 300, 예절: 300 }, g: [['마법학', 'S'], ['연금술', 'S']],
+add('magic', '왕궁마법사', { est: ['사교평가', '지능', '마력'], s: { 마법평가: 450, 사교평가: 250, 지능: 900, 마력: 900, 정신력: 500, 기품: 300, 예절: 300 }, g: [['마법학', 'S'], ['연금술', 'S']],
   ev: ['마법평가 350·마법학 A·연금술 B에서 대마법사 퀘스트 시작', '몬스터 20마리를 마법으로 처치 (도망·퇴치 스프레이 불인정)', '대마법사 지팡이로 무투회 우승'],
   pri: '질서 성향이 유리', card: ['마법의 계승', '지능·마력·정신력 70에서 시작, 감소 없음', '운명'], save: '대마법사 퀘스트 완료 직전',
   u: ['사교평가 250 조건: 149에서 성공한 사례가 있음', '지능·마력 900이 각각인지 평균인지 원문이 불명확 (각각으로 계산)'] });
@@ -342,7 +342,7 @@ add('magic', '마법사무원', { s: { 마법평가: 250 }, a: [[M, 500]], g: [[
   card: ['안정적인 공무원', '시작 골드 +3,000', '운명'], save: '대마법사 퀘스트 완료 전' });
 add('magic', '마법 사범', { s: { 지능: 300, 마력: 300 }, g: [['마법학', 'A']], pri: '지능·마력이 아주 높으면 마법사무원 만남으로 바뀔 수 있음',
   card: ['마법 교육 과정', '질서 성향이면 매월 기력 회복', '신념'], save: '마법사무원 만남 전' });
-add('magic', '마법진 도안사', { s: { 예술평가: 100, 감수성: 500 }, g: [['마법학', 'A'], ['미술', 'B']], ev: ['마법학 수업 이벤트 → 미술 수업 이벤트'],
+add('magic', '마법진 도안사', { est: ['미술'], s: { 예술평가: 100, 감수성: 500 }, g: [['마법학', 'A'], ['미술', 'B']], ev: ['마법학 수업 이벤트 → 미술 수업 이벤트'],
   card: ['시간을 조종하는 마법진', '탐험 중 시간이 느리게 흐름', '신념'], save: '마법학 A 직후', u: ['미술 등급: 조건표는 B, 진행 설명은 A'] });
 add('magic', '마도공학자', { s: { 지능: 960, 마력: 520, 정신력: 520 }, a: [[M, 800]], g: [['마법학', 'A'], ['연금술', 'A']],
   card: ['진보된 마도 공학', '전투 마법 공격 증가', '신념'], save: '마법평가가 높아지기 전', u: ["'정신력이 마력보다 높아야 한다'는 조건과 마력이 높아도 성공했다는 기록이 함께 있음"] });
@@ -363,7 +363,7 @@ add('chaos', '살롱 로비스트', { s: { 지능: 500, 사교평가: 350 }, sm:
   u: ['연회 참가 0회로도 성공한 기록', '로비 수락이 필수라는 설명은 수확제 문서 기준'] });
 add('chaos', '괴도', { s: { 민첩: 600, 센스: 600, 지능: 600 }, ev: ['민첩 400: 괴도를 숨겨줌', '센스 400: 괴도와 놀러 다님', '지능 400: 백작가에서 괴도와 승부', '자유행동의 필수 이벤트'],
   pri: '뒷골목의 제왕보다 우선', card: ['몸이 기억하는 손기술', '구매 시 가끔 +1개, 성향이 혼돈 쪽으로 이동', '자유'], save: '첫 괴도 이벤트 전' });
-add('chaos', '뒷골목의 제왕', { s: { 전사평가: 400, 힘: 800, 체력: 450 }, al: 'chaos',
+add('chaos', '뒷골목의 제왕', { est: ['체력'], s: { 전사평가: 400, 힘: 800, 체력: 450 }, al: 'chaos',
   pri: '점술가·괴도 이벤트를 봤으면 밀려서 나오지 않음', card: ['알 수 없는 수입', '매월 100골드', '자유'], save: '점술가·괴도 이벤트 전',
   u: ['체력 하한은 400~450 추정', '지능이 관여할 가능성 (미확인)'] });
 add('chaos', '팜므파탈', { s: { 매력: 700, 화술: 700 }, g: [['주점', 'A']], al: 'chaos',
@@ -376,11 +376,11 @@ add('art', '왕립예술학회장', { s: { 예술평가: 400, 예절: 150 }, a: 
   pri: '예술평가가 4대 평가 중 최고여야 함. 혼돈이면 불가', card: ['뛰어난 안목', '감수성·센스·매력 70에서 시작, 감소 없음', '운명'], save: '17세 수확제 직전',
   u: ['린네를 보지 않아도 성공했다는 기록'] });
 add('art', '화가', { s: { 감수성: 300, 센스: 300 }, g: [['미술', 'B']], card: ['예술적인 음식', '요리대회 +50점', '신념'], save: '예술평가 400 전' });
-add('art', '무용교사', { s: { 센스: 300, 매력: 300 }, x: { 센스: 709, 감수성: 459, 기품: 299, 예술평가: 249 }, g: [['무용', 'A']],
+add('art', '무용교사', { est: ['상한예술평가'], s: { 센스: 300, 매력: 300 }, x: { 센스: 709, 감수성: 459, 기품: 299, 예술평가: 249 }, g: [['무용', 'A']],
   pri: '기품 300 이상이면 프리마 발레리나 쪽. 수확제 수상은 예술평가를 올리므로 자제', card: ['우아한 움직임', '드레스 보유 효과 4배', '신념'], save: '기품 300 도달 전',
   u: ['예술평가 260에서도 성공했다는 기록'] });
 add('art', '프리마 발레리나', { s: { 기품: 300, 감수성: 710, 센스: 710 }, ev: ['수확제 무용 부문 수상'], card: ['무용단 순회공연', '탐험 기력 소모 감소', '신념'], save: '수확제 직전' });
-add('art', '음악교사', { s: { 감수성: 300, 매력: 300 }, x: { 감수성: 599, 센스: 610, 예술평가: 270 }, g: [['음악', 'B']],
+add('art', '음악교사', { est: ['상한감수성', '상한센스', '상한예술평가'], s: { 감수성: 300, 매력: 300 }, x: { 감수성: 599, 센스: 610, 예술평가: 270 }, g: [['음악', 'B']],
   pri: '가창 우승 + 음악 A면 프리마돈나 쪽', card: ['경쾌한 걸음', '탐험 이동 속도 최대', '신념'], save: '가창대회 우승 전',
   u: ['감수성·센스 상한은 추정값', '예술평가 280에서도 떴다는 기록'] });
 add('art', '프리마돈나', { s: { 감수성: 300, 매력: 300, 화술: 300 }, g: [['음악', 'A']], ev: ['수확제 가창 1회 우승'], card: ['당당한 목소리', '옷가게 가격 절반', '신념'], save: '수확제 직전' });
@@ -437,7 +437,7 @@ add('marry', '미혼', { total: [3600, null], ev: ['특수 결혼 조건 미충�
 add('marry', '일반인과 결혼', { total: [null, 3600], ev: ['특수 결혼 조건 미충족'], pri: '총합 3600 이하면 직장 동료와 결혼', save: '마지막 2월', u: ['총합 3600 경계가 미혼과 겹침'] });
 
 /* ---- 히든 ---- */
-add('hidden', '큐브', { g: [['집안일', 'B']], ev: ['집안일 반복 중 큐브 선택지 이벤트 고르기', '큐브 병간호·이불 덮어주는 일러스트가 나오면 거의 완료', '보조 경로: 탐험 중 생일 맞기, 탐험·무투회에서 쓰러져 큐브의 도움 받기'],
+add('hidden', '큐브', { est: ['집안일'], g: [['집안일', 'B']], ev: ['집안일 반복 중 큐브 선택지 이벤트 고르기', '큐브 병간호·이불 덮어주는 일러스트가 나오면 거의 완료', '보조 경로: 탐험 중 생일 맞기, 탐험·무투회에서 쓰러져 큐브의 도움 받기'],
   card: ['애정이 담긴 식단', '식단 효과 2배', '자유'], save: '마지막 2월', u: ['집안일 B 이상은 추정'] });
 add('hidden', '예언의 아이', { ev: ['보석 11개: 프린세스·여왕·마왕 + 결혼 8명을 모두 달성 (여러 회차)'], card: ['부디 행복하길', '장착한 모든 운명카드 효과 제거', '운명'], save: '11번째 핵심 엔딩 직전',
   u: ['첫 엔딩을 보면 별도로 「예언의 아이?」 카드(모든 활동 성공률 +10%p)를 받음'] });
@@ -468,20 +468,29 @@ const GROUPS = { P: ['체력', '힘', '민첩'], M: ['지능', '마력', '정신
 const AVG = { 체힘민: GROUPS.P, 지마정: GROUPS.M, 기예화: GROUPS.C, 감센매: GROUPS.S };
 const BASE = [...GROUPS.P, ...GROUPS.M, ...GROUPS.C, ...GROUPS.S];
 const RATE = ['전사평가', '마법평가', '사교평가', '예술평가'];
+const isEst = (e, k) => !!e.est?.includes(k);
+const EST_TAG = ' <small>(추정)</small>';
+/* 성향 판정: met 충족 / miss 확실한 미달 / warn 경계·부호가 추정이라 단정 못 함 */
+const alJudge = (e, v) => {
+  if (e.al === 'demon') return v <= -225 ? 'met' : 'miss';
+  if (e.al === 'hi') return v >= 225 ? 'met' : isEst(e, '성향') && v <= -225 ? 'warn' : 'miss';
+  if (e.al === 'order') return v >= -150 ? 'met' : v < -225 ? 'miss' : 'warn';
+  return v < -150 ? 'met' : v > 150 ? 'miss' : 'warn';
+};
 const AL = { hi: ['+225 이상', v => v >= 225, 225], demon: ['-225 이하', v => v <= -225, -225], order: ['중립·질서', v => v >= -150, -150], chaos: ['혼돈', v => v < -150, -151] };
 const RANK = { D: 1, C: 2, B: 3, A: 4, S: 5 };
 
 /* ---------- 조건 표시 ---------- */
 function reqRows(e) {
   const r = [];
-  (e.g || []).forEach(([s, g]) => r.push([s, g + ' 이상']));
-  if (e.any) r.push(['등급 (택1)', e.any.map(([s, g]) => `${s} ${g}`).join(' 또는 ')]);
-  Object.entries(e.s || {}).forEach(([k, v]) => r.push([k, v + ' 이상' + (e.x?.[k] != null ? ` · ${e.x[k]} 이하` : '')]));
-  Object.entries(e.x || {}).forEach(([k, v]) => { if (e.s?.[k] == null) r.push([k, `<span class="bad">${v} 이하</span>`]); });
+  (e.g || []).forEach(([s, g]) => r.push([s, g + ' 이상' + (isEst(e, s) ? EST_TAG : '')]));
+  if (e.any) r.push(['등급 (택1)', e.any.map(([s, g]) => `${s} ${g}`).join(' 또는 ') + (e.any.some(([s]) => isEst(e, s)) ? EST_TAG : '')]);
+  Object.entries(e.s || {}).forEach(([k, v]) => r.push([k, v + ' 이상' + (isEst(e, k) ? EST_TAG : '') + (e.x?.[k] != null ? ` · ${e.x[k]} 이하` + (isEst(e, '상한' + k) ? EST_TAG : '') : '')]));
+  Object.entries(e.x || {}).forEach(([k, v]) => { if (e.s?.[k] == null) r.push([k, `<span class="bad">${v} 이하</span>` + (isEst(e, '상한' + k) ? EST_TAG : '')]); });
   if (e.anyS) r.push(['평가 (택1)', e.anyS.map(([k, v]) => `${k} ${v}`).join(' 또는 ')]);
   (e.a || []).forEach(([g, v]) => r.push([`${AVG[g].join('·')} 평균`, v]));
   (e.sm || []).forEach(([n, , v]) => r.push([n + ' 합', v + ' 이상']));
-  if (e.al) r.push(['성향', AL[e.al][0]]);
+  if (e.al) r.push(['성향', AL[e.al][0] + (e.al === 'demon' ? '' : isEst(e, '성향') ? ' <small>(부호 추정)</small>' : e.al === 'hi' ? '' : ' <small>(경계 추정)</small>')]);
   if (e.total) r.push(['12개 능력치 총합', e.total[0] ? e.total[0].toLocaleString() + ' 이상' : e.total[1].toLocaleString() + ' 이하']);
   if (e.money) r.push(['소지금', '50,000골드 이상']);
   return r;
@@ -522,26 +531,48 @@ function endingList(cat) {
     <div id="results">${results()}</div>
     ${note('수치는 대부분 <b>나무위키 단일 출처</b>(얼리 액세스 기준)입니다. ⚠️는 자료가 엇갈리거나 추정인 항목입니다. 같은 우선순위의 조건을 여러 개 채우면 <b>무작위</b>로 결정될 수 있으니(엔딩 납치) 원치 않는 조건은 채우지 마세요.')}`;
 }
-const redraw = () => { const r = document.getElementById('results'); if (r) r.innerHTML = results(); };
+const redraw = () => {
+  const r = document.getElementById('results');
+  if (!r) return;
+  const open = new Set([...r.querySelectorAll('details.end[open] input')].map(i => i.value));
+  r.innerHTML = results();
+  r.querySelectorAll('details.end').forEach(d => { if (open.has(d.querySelector('input').value)) d.open = true; });
+};
 
 /* ---------- 능력치 비교 ---------- */
 const val = k => stats[k] === undefined || stats[k] === '' ? null : Number(stats[k]);
 const have = (s, g) => !stats['g_' + s] ? null : (RANK[stats['g_' + s]] || 0) >= RANK[g];
 function judge(e) {
-  const miss = [], over = [], unknown = []; let met = 0, gap = 0;
-  const need = (label, v, min, extra) => { if (v == null) unknown.push(label); else if (v >= min) met++; else { miss.push(`${label} <b>+${min - v}</b>${extra || ''}`); gap += min - v; } };
+  const miss = [], over = [], unknown = [], warns = []; let met = 0, gap = 0;
+  const fail = (key, text, d) => { if (isEst(e, key)) warns.push(text); else { miss.push(text); gap += d; } };
+  const need = (label, v, min, extra, key = label) => { if (v == null) unknown.push(label); else if (v >= min) met++; else fail(key, `${label} <b>+${min - v}</b>${extra || ''}`, min - v); };
   Object.entries(e.s || {}).forEach(([k, v]) => need(k, val(k), v));
   (e.a || []).forEach(([g, v]) => { const xs = AVG[g].map(val); need(`${AVG[g].join('·')} 합`, xs.includes(null) ? null : xs.reduce((a, b) => a + b, 0), v * 3); });
   (e.sm || []).forEach(([n, ks, v]) => { const xs = ks.map(val); need(n, xs.includes(null) ? null : xs.reduce((a, b) => a + b, 0), v); });
-  if (e.anyS) { const xs = e.anyS.map(([k, v]) => [k, v, val(k)]).filter(x => x[2] != null);
-    if (!xs.length) unknown.push('전사/마법평가'); else if (xs.some(x => x[2] >= x[1])) met++; else { const b = xs.sort((p, q) => q[2] - p[2])[0]; need(b[0], b[2], b[1], ' (택1)'); } }
-  (e.g || []).forEach(([s, g]) => { const h = have(s, g); if (h == null) unknown.push(s + ' 등급'); else if (h) met++; else { miss.push(`${s} <b>${g}</b> 필요`); gap += 100; } });
-  if (e.any) { const h = e.any.map(([s, g]) => have(s, g)); if (h.includes(true)) met++; else if (h.every(x => x === null)) unknown.push('택1 등급'); else { miss.push(e.any.map(([s, g]) => `${s} ${g}`).join(' 또는 ') + ' 필요'); gap += 100; } }
-  if (e.al) { const v = val('성향'); if (v == null) unknown.push('성향'); else if (AL[e.al][1](v)) met++; else { const d = AL[e.al][2] - v; miss.push(`성향 <b>${d > 0 ? '+' : ''}${d}</b> (${AL[e.al][0]})`); gap += Math.abs(d); } }
+  /* 택1: 하나라도 충족하면 충족, 빈 항목이 남아 있으면 미확인, 모두 입력하고 모두 미달일 때만 부족 */
+  if (e.anyS) { const xs = e.anyS.map(([k, v]) => [k, v, val(k)]);
+    if (xs.some(x => x[2] != null && x[2] >= x[1])) met++;
+    else if (xs.some(x => x[2] == null)) unknown.push(xs.filter(x => x[2] == null).map(x => x[0]).join('/') + ' (택1)');
+    else { const b = xs.sort((p, q) => (p[1] - p[2]) - (q[1] - q[2]))[0]; need(b[0], b[2], b[1], ' (택1)'); } }
+  (e.g || []).forEach(([s, g]) => { const h = have(s, g); if (h == null) unknown.push(s + ' 등급'); else if (h) met++; else fail(s, `${s} <b>${g}</b> 필요`, 100); });
+  if (e.any) { const h = e.any.map(([s, g]) => have(s, g));
+    if (h.includes(true)) met++;
+    else if (h.includes(null)) unknown.push(e.any.filter((x, i) => h[i] === null).map(x => x[0]).join('/') + ' 등급 (택1)');
+    else fail(e.any[0][0], e.any.map(([s, g]) => `${s} ${g}`).join(' 또는 ') + ' 필요', 100); }
+  if (e.al) { const v = val('성향');
+    if (v == null) unknown.push('성향');
+    else { const r = alJudge(e, v), d = AL[e.al][2] - v;
+      if (r === 'met') met++;
+      else if (r === 'warn') warns.push(`성향 ${v} — ${AL[e.al][0]} 여부를 게임에서 확인`);
+      else { miss.push(`성향 <b>${d > 0 ? '+' : ''}${d}</b> (${AL[e.al][0]})`); gap += Math.abs(d); } } }
   if (e.total) { const xs = BASE.map(val); if (xs.includes(null)) unknown.push('12개 총합'); else { const t = xs.reduce((a, b) => a + b, 0), [lo, hi] = e.total; if (lo && t < lo) { miss.push(`총합 <b>+${lo - t}</b>`); gap += lo - t; } else if (hi && t > hi) over.push(`총합 ${t} (${hi} 이하)`); else met++; } }
-  Object.entries(e.x || {}).forEach(([k, v]) => { const c = val(k); if (c == null) return; if (c > v) over.push(`${k} ${c} → ${v} 이하${RATE.includes(k) ? ' (평가치는 못 내림: 이전 세이브)' : ''}`); });
+  Object.entries(e.x || {}).forEach(([k, v]) => {
+    const c = val(k);
+    if (c == null) { unknown.push(`${k} 상한(${v})`); return; }
+    if (c > v) (isEst(e, '상한' + k) ? warns : over).push(`${k} ${c} → ${v} 이하${RATE.includes(k) ? ' (평가치는 못 내림: 이전 세이브)' : ''}`);
+  });
   if (e.money) unknown.push('소지금');
-  return { e, miss, over, unknown, met, gap };
+  return { e, miss, over, unknown, warns, met, gap };
 }
 const howUp = e => {
   const keys = Object.entries(e.s || {}).filter(([k, v]) => val(k) != null && val(k) < v).map(([k]) => k);
@@ -549,39 +580,41 @@ const howUp = e => {
     return it ? `${k}: ${it[0]} +${it[4][k]} (${it[1]} ${it[2]}G)` : RATE.includes(k) ? `${k}: 교육·대회·성 방문으로만 상승` : ''; }).filter(Boolean);
 };
 function judgeCard(j) {
-  const { e, miss, over, unknown } = j, up = howUp(e);
-  const head = over.length ? '⛔ 초과' : miss.length ? '부족 있음' : unknown.length ? '미입력 있음' : '✅ 수치 충족';
+  const { e, miss, over, unknown, warns } = j, up = howUp(e);
+  const head = over.length ? '⛔ 초과' : miss.length ? '부족 있음' : unknown.length ? '미입력 있음' : warns.length ? '⚠️ 추정 조건 확인' : '✅ 수치 충족';
   return card(e.n, (over.length ? warn('<b>초과</b> ' + over.join('<br>')) : '') +
     (miss.length ? list(miss) : '') +
+    (warns.length ? `<div class="ev unsure"><b>⚠️ 추정 조건 (달성 불가로 판정하지 않음)</b>${list(warns)}</div>` : '') +
     (unknown.length ? note('미입력: ' + unknown.join(', ')) : '') +
     (up.length ? `<div class="ev"><b>올리는 아이템</b><br>${up.join('<br>')}</div>` : '') +
     (e.ev ? `<div class="ev"><b>따로 확인할 이벤트</b>${list(e.ev)}</div>` : '') +
     `<button class="chip" data-fav="${e.n}">비교에서 빼기</button>`, head);
 }
 function conflicts(es) {
-  const out = [];
+  const out = [], maybe = [];
   es.forEach(a => es.forEach(b => {
-    Object.entries(a.x || {}).forEach(([k, v]) => { if ((b.s?.[k] || 0) > v) out.push(`${k}: <b>${b.n}</b> ${b.s[k]} 이상 ↔ <b>${a.n}</b> ${v} 이하`); });
-    if ((a.al === 'chaos' || a.al === 'demon') && (b.al === 'hi' || b.al === 'order')) out.push(`<b>${a.n}</b>(혼돈) ↔ <b>${b.n}</b>(${AL[b.al][0]})`);
+    Object.entries(a.x || {}).forEach(([k, v]) => { if ((b.s?.[k] || 0) > v) (isEst(a, '상한' + k) || isEst(b, k) ? maybe : out).push(`${k}: <b>${b.n}</b> ${b.s[k]} 이상 ↔ <b>${a.n}</b> ${v} 이하`); });
+    if ((a.al === 'chaos' || a.al === 'demon') && (b.al === 'hi' || b.al === 'order')) (isEst(b, '성향') ? maybe : out).push(`<b>${a.n}</b>(혼돈) ↔ <b>${b.n}</b>(${AL[b.al][0]})`);
   }));
-  return out.length ? warn('<b>한 번에 함께 채울 수 없음</b> — 분기 세이브가 필요합니다' + list([...new Set(out)])) : '';
+  return (out.length ? warn('<b>한 번에 함께 채울 수 없음</b> — 분기 세이브가 필요합니다' + list([...new Set(out)])) : '')
+    + (maybe.length ? warn('<b>⚠️ 추정 조건 기준으로는 겹침</b> — 게임에서 확인하세요' + list([...new Set(maybe)])) : '');
 }
 function matrix(es) {
   if (es.length < 2) return '';
-  const cell = (e, k) => [e.s?.[k] != null ? '≥' + e.s[k] : '', e.x?.[k] != null ? `<span class="bad">≤${e.x[k]}</span>` : ''].join(' ').trim();
+  const cell = (e, k) => [e.s?.[k] != null ? '≥' + e.s[k] + (isEst(e, k) ? '?' : '') : '', e.x?.[k] != null ? `<span class="bad">≤${e.x[k]}${isEst(e, '상한' + k) ? '?' : ''}</span>` : ''].join(' ').trim();
   const rows = [...BASE, ...RATE].filter(k => es.some(e => cell(e, k))).map(k => [k, ...es.map(e => cell(e, k) || '–')]);
   Object.entries(AVG).forEach(([g, ks]) => { if (es.some(e => e.a?.some(x => x[0] === g))) rows.push([ks.join('·') + ' 평균', ...es.map(e => e.a?.find(x => x[0] === g)?.[1] ?? '–')]); });
   if (es.some(e => e.al)) rows.push(['성향', ...es.map(e => e.al ? AL[e.al][0] : '–')]);
   const gs = [...new Set(es.flatMap(e => [...(e.g || []), ...(e.any || [])].map(x => x[0])))];
   gs.forEach(s => rows.push([s, ...es.map(e => (e.g || []).find(x => x[0] === s)?.[1] ?? ((e.any || []).find(x => x[0] === s) ? e.any.find(x => x[0] === s)[1] + '(택1)' : '–'))]));
-  return rows.length ? card('조건 나란히 보기', grid(['항목', ...es.map(e => e.n)], rows)) : '';
+  return rows.length ? card('조건 나란히 보기', grid(['항목', ...es.map(e => e.n)], rows) + note('? 표시는 추정 조건')) : '';
 }
 function recommend() {
   if (!BASE.concat(RATE).some(k => val(k) != null)) return note('능력치를 입력하면 가까운 엔딩을 추천합니다.');
   const all = E.filter(e => !done.has(e.n) && (e.s || e.a)).map(judge).filter(j => j.met + j.miss.length && !j.over.length);
   const ok = all.filter(j => !j.miss.length && !j.unknown.length);
   const near = all.filter(j => !ok.includes(j) && j.met).sort((p, q) => p.miss.length - q.miss.length || p.unknown.length - q.unknown.length || p.gap - q.gap).slice(0, 6);
-  const line = j => `<div class="rec"><span><b>${j.e.n}</b><small>${j.miss.length ? '부족 ' + j.miss.join(', ') : j.unknown.length ? '입력한 항목은 충족 · 미입력 ' + j.unknown.length + '개' : '수치 충족 (이벤트 확인)'}</small></span><button class="star" data-fav="${j.e.n}" aria-label="비교에 추가">${favs.has(j.e.n) ? '★' : '☆'}</button></div>`;
+  const line = j => `<div class="rec"><span><b>${j.e.n}</b><small>${j.miss.length ? '부족 ' + j.miss.join(', ') : j.unknown.length ? '입력한 항목은 충족 · 미입력 ' + j.unknown.length + '개' : j.warns.length ? '확정 조건 충족' : '수치 충족 (이벤트 확인)'}${j.warns.length ? ' · ⚠️ 추정 조건 주의: ' + j.warns.join(', ') : ''}</small></span><button class="star" data-fav="${j.e.n}" aria-label="비교에 추가">${favs.has(j.e.n) ? '★' : '☆'}</button></div>`;
   return card('✅ 수치 충족 (미달성)', ok.map(line).join('') || note('아직 없습니다.')) + card('거의 다 온 엔딩', near.map(line).join('') || note('입력을 더 해 주세요.'));
 }
 function compareOut() {
@@ -679,7 +712,7 @@ document.addEventListener('click', e => {
   else if (d.status) { status = d.status; document.querySelectorAll('[data-status]').forEach(b => b.setAttribute('aria-pressed', b === t)); redraw(); }
   else if (d.todo !== undefined) { onlyTodo = d.todo === '1'; rerender(); }
   else if (d.jump) { query = d.jump; status = 'all'; const keep = hideDone; hideDone = false; show('ending', 'all'); const c = document.getElementById('results');
-    c.innerHTML = note('선택한 엔딩') + endingCard(byName[d.jump], true); hideDone = keep; query = ''; document.getElementById('q').value = ''; }
+    c.innerHTML = '<p class="note" data-jumped>선택한 엔딩</p>' + endingCard(byName[d.jump], true); hideDone = keep; query = ''; document.getElementById('q').value = ''; }
   else if ('reset' in d) { if (!confirm('입력한 능력치를 모두 지울까요?')) return; Object.keys(stats).forEach(k => delete stats[k]); store('adeline-stats', stats); rerender(); }
 });
 document.addEventListener('input', e => {
@@ -694,7 +727,10 @@ document.addEventListener('change', e => {
   else if (t.type === 'checkbox' && t.value !== 'on') {
     t.checked ? done.add(t.value) : done.delete(t.value);
     store(KEY, [...done]);
-    if (cur === 'ending') { const d = t.closest('details'); d.classList.toggle('got', t.checked); const nm = d.querySelector('.nm'); nm.innerHTML = nm.innerHTML.replace('✅ ', ''); if (t.checked) nm.innerHTML = '✅ ' + nm.innerHTML; }
+    if (cur === 'ending') {
+      if (document.querySelector('[data-jumped]')) { const d = t.closest('details'); d.classList.toggle('got', t.checked); const nm = d.querySelector('.nm'); nm.innerHTML = nm.innerHTML.replace('✅ ', ''); if (t.checked) nm.innerHTML = '✅ ' + nm.innerHTML; }
+      else redraw();
+    }
     else if (document.getElementById('sum')) { if (onlyTodo) rerender(); else document.getElementById('sum').innerHTML = checkSummary(); }
   }
 });
